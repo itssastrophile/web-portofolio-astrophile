@@ -1,0 +1,572 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Asti Febryuna Putri Malieti | Influencer &amp; Content Creator Portfolio</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&amp;family=Inter:wght@400;500;600&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "inverse-surface": "#313030",
+                    "outline": "#747878",
+                    "surface-variant": "#e5e2e1",
+                    "on-background": "#1c1b1b",
+                    "tertiary-container": "#ffffff",
+                    "primary": "#5d5f5f",
+                    "on-tertiary-fixed": "#2c1325",
+                    "on-primary-container": "#747676",
+                    "surface-bright": "#fcf8f8",
+                    "surface-container-highest": "#e5e2e1",
+                    "inverse-primary": "#c6c6c7",
+                    "on-surface": "#1c1b1b",
+                    "error": "#ba1a1a",
+                    "inverse-on-surface": "#f4f0ef",
+                    "on-primary": "#ffffff",
+                    "on-error": "#ffffff",
+                    "surface": "#fcf8f8",
+                    "on-error-container": "#93000a",
+                    "surface-container-low": "#f6f3f2",
+                    "primary-fixed-dim": "#c6c6c7",
+                    "tertiary": "#765469",
+                    "on-surface-variant": "#444748",
+                    "outline-variant": "#c4c7c8",
+                    "secondary-fixed": "#dce2f7",
+                    "on-primary-fixed": "#1a1c1c",
+                    "background": "#fcf8f8",
+                    "surface-dim": "#ddd9d9",
+                    "surface-tint": "#5d5f5f",
+                    "secondary-fixed-dim": "#c0c6db",
+                    "secondary-container": "#d9dff5",
+                    "surface-container": "#f1edec",
+                    "secondary": "#575e70",
+                    "error-container": "#ffdad6",
+                    "on-secondary-fixed-variant": "#404758",
+                    "tertiary-fixed-dim": "#e5bad3",
+                    "primary-container": "#ffffff",
+                    "on-secondary-container": "#5c6274",
+                    "on-tertiary-container": "#8f6b81",
+                    "on-secondary": "#ffffff",
+                    "on-tertiary": "#ffffff",
+                    "on-primary-fixed-variant": "#454747",
+                    "on-tertiary-fixed-variant": "#5c3d51",
+                    "tertiary-fixed": "#ffd8ed",
+                    "surface-container-lowest": "#ffffff",
+                    "primary-fixed": "#e2e2e2",
+                    "on-secondary-fixed": "#141b2b",
+                    "surface-container-high": "#ebe7e7"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.25rem",
+                    "lg": "0.5rem",
+                    "xl": "0.75rem",
+                    "full": "9999px"
+            },
+            "spacing": {
+                    "section-gap": "160px",
+                    "gutter": "32px",
+                    "unit": "8px",
+                    "container-max": "1280px",
+                    "margin-mobile": "24px",
+                    "margin-desktop": "80px"
+            },
+            "fontFamily": {
+                    "display-lg-mobile": ["Poppins"],
+                    "display-lg": ["Poppins"],
+                    "headline-md": ["Poppins"],
+                    "headline-sm": ["Poppins"],
+                    "body-md": ["Inter"],
+                    "label-caps": ["Inter"],
+                    "body-lg": ["Inter"]
+            },
+            "fontSize": {
+                    "display-lg-mobile": ["40px", {"lineHeight": "1.2", "fontWeight": "600"}],
+                    "display-lg": ["64px", {"lineHeight": "1.1", "letterSpacing": "-0.02em", "fontWeight": "600"}],
+                    "headline-md": ["32px", {"lineHeight": "1.3", "fontWeight": "500"}],
+                    "headline-sm": ["24px", {"lineHeight": "1.4", "fontWeight": "500"}],
+                    "body-md": ["16px", {"lineHeight": "1.6", "fontWeight": "400"}],
+                    "label-caps": ["12px", {"lineHeight": "1.2", "letterSpacing": "0.1em", "fontWeight": "600"}],
+                    "body-lg": ["18px", {"lineHeight": "1.6", "fontWeight": "400"}]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        @keyframes marquee {
+            0% { transform: translateX(0); }
+            100% { transform: translateX(-50%); }
+        }
+        .animate-marquee {
+            animation: marquee 30s linear infinite;
+        }
+        .glass-card {
+            background: rgba(255, 255, 255, 0.4);
+            backdrop-filter: blur(12px);
+            border: 1px solid rgba(255, 255, 255, 0.3);
+        }
+        .reveal {
+            opacity: 0;
+            transform: translateY(30px);
+            transition: all 0.8s cubic-bezier(0.22, 1, 0.36, 1);
+        }
+        .reveal.active {
+            opacity: 1;
+            transform: translateY(0);
+        }
+    </style>
+</head>
+<body class="bg-background text-on-background selection:bg-tertiary-fixed selection:text-on-tertiary-fixed overflow-x-hidden">
+<!-- TopNavBar -->
+<nav class="fixed top-4 left-1/2 -translate-x-1/2 w-[90%] max-w-7xl rounded-full bg-surface/80 backdrop-blur-xl z-50 flex justify-between items-center px-8 py-4 shadow-xl border border-white/10">
+<div class="font-display-lg-mobile text-headline-sm tracking-tighter text-on-surface">Asti Febryuna</div>
+<div class="hidden md:flex gap-8">
+<a class="font-label-caps text-label-caps tracking-widest text-primary border-b border-primary/30 pb-1 hover:text-primary transition-all duration-500 ease-out" href="#home">Home</a>
+<a class="font-label-caps text-label-caps tracking-widest text-on-surface-variant/70 hover:text-primary transition-all duration-500 ease-out" href="#about">About</a>
+<a class="font-label-caps text-label-caps tracking-widest text-on-surface-variant/70 hover:text-primary transition-all duration-500 ease-out" href="#portfolio">Portfolio</a>
+<a class="font-label-caps text-label-caps tracking-widest text-on-surface-variant/70 hover:text-primary transition-all duration-500 ease-out" href="#services">Services</a>
+<a class="font-label-caps text-label-caps tracking-widest text-on-surface-variant/70 hover:text-primary transition-all duration-500 ease-out" href="#contact">Contact</a>
+</div>
+<button class="bg-primary text-on-primary px-6 py-2 rounded-full font-label-caps text-label-caps tracking-widest hover:scale-105 transition-transform duration-300">Collaborate</button>
+</nav>
+<!-- Hero Section -->
+<section class="relative min-h-screen flex items-center pt-24 overflow-hidden px-margin-desktop" id="home">
+<div class="absolute top-0 right-0 w-1/2 h-full -z-10 opacity-40">
+
+</div>
+<div class="grid grid-cols-1 md:grid-cols-12 gap-gutter items-center w-full max-w-container-max mx-auto">
+<div class="md:col-span-7 reveal">
+<p class="font-label-caps text-label-caps tracking-[0.3em] text-tertiary mb-4">INFLUENCER | CREATOR | VISIONARY</p>
+<h1 class="font-display-lg text-display-lg mb-6 leading-tight">Asti Febryuna <br/> Putri Malieti</h1>
+<p class="font-body-lg text-body-lg text-on-surface-variant max-w-lg mb-10 leading-relaxed">
+                    Personal Branding Enthusiast dedicated to crafting aesthetic narratives that resonate. Transforming brand visions into digital experiences through authentic storytelling and high-fidelity content.
+                </p>
+<div class="flex gap-4">
+<button class="bg-inverse-surface text-inverse-on-surface px-8 py-4 rounded-full font-label-caps text-label-caps transition-all hover:bg-tertiary">Explore Portfolio</button>
+<button class="border border-inverse-surface text-inverse-surface px-8 py-4 rounded-full font-label-caps text-label-caps hover:bg-surface-container transition-all">Let's Collaborate</button>
+</div>
+</div>
+<div class="md:col-span-5 relative reveal" style="transition-delay: 200ms;">
+<div class="aspect-[4/5] rounded-[40px] overflow-hidden shadow-2xl relative z-10">
+<img class="w-full h-full object-cover transform hover:scale-110 transition-transform duration-1000" data-alt="A professional high-fashion editorial portrait of Asti Febryuna, a young Indonesian woman with elegant features and stylish attire. She is posed gracefully against a minimalist, high-key studio background with soft lavender and pink cinematic lighting. The image captures a sense of sophisticated professionalism and approachable luxury, reflecting her status as a premier content creator." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBCTqJ1mNyb2wbNP7GjnIwEA6nrBkCoIN4RlMhFFCiRiN4Ykx40RRBzf1VRKCoYCrJSLxxWy0LQR14K5nxO1w5Xt0UNx9qr5SMQwJU49SVLmmAWdQZYyDQPfUxCdTBmkhm2BaHf9d6wxagRnQpj7wM8IA9sNkcEq3CM00cUsYNPrx3TRBYgmHbQcsfOFTRzHonb7yYOOrVUnsn_loT-sNLZgDRweqw4D_FEkzvsoDUaul8_IWHFgVf6"/>
+</div>
+<div class="absolute -bottom-8 -left-8 glass-card p-6 rounded-2xl shadow-xl z-20">
+<p class="font-headline-sm text-headline-sm text-primary">500K+</p>
+<p class="font-label-caps text-label-caps text-on-surface-variant">Global Reach</p>
+</div>
+</div>
+</div>
+</section>
+<!-- Marquee Brands -->
+<div class="py-12 border-y border-outline-variant/10 bg-surface-container-low reveal">
+<div class="flex overflow-hidden group">
+<div class="flex animate-marquee whitespace-nowrap gap-24 items-center">
+<span class="font-display-lg text-headline-sm text-outline-variant uppercase tracking-widest opacity-50">L'Oréal</span>
+<span class="font-display-lg text-headline-sm text-outline-variant uppercase tracking-widest opacity-50">Chanel Beauty</span>
+<span class="font-display-lg text-headline-sm text-outline-variant uppercase tracking-widest opacity-50">Samsung Mobile</span>
+<span class="font-display-lg text-headline-sm text-outline-variant uppercase tracking-widest opacity-50">Zara Home</span>
+<span class="font-display-lg text-headline-sm text-outline-variant uppercase tracking-widest opacity-50">Starbucks</span>
+<span class="font-display-lg text-headline-sm text-outline-variant uppercase tracking-widest opacity-50">Sephora</span>
+<!-- Duplicate for seamless loop -->
+<span class="font-display-lg text-headline-sm text-outline-variant uppercase tracking-widest opacity-50">L'Oréal</span>
+<span class="font-display-lg text-headline-sm text-outline-variant uppercase tracking-widest opacity-50">Chanel Beauty</span>
+<span class="font-display-lg text-headline-sm text-outline-variant uppercase tracking-widest opacity-50">Samsung Mobile</span>
+<span class="font-display-lg text-headline-sm text-outline-variant uppercase tracking-widest opacity-50">Zara Home</span>
+<span class="font-display-lg text-headline-sm text-outline-variant uppercase tracking-widest opacity-50">Starbucks</span>
+<span class="font-display-lg text-headline-sm text-outline-variant uppercase tracking-widest opacity-50">Sephora</span>
+</div>
+</div>
+</div>
+<!-- About Me -->
+<section class="py-section-gap px-margin-desktop bg-surface" id="about">
+<div class="max-w-container-max mx-auto grid grid-cols-1 md:grid-cols-2 gap-20 items-center">
+<div class="reveal">
+<div class="aspect-square rounded-3xl overflow-hidden relative">
+<img class="w-full h-full object-cover" data-alt="A candid, lifestyle photograph of Asti Febryuna working in a bright, modern creative studio. She is surrounded by professional photography equipment, mood boards, and aesthetic interior decor. The lighting is soft and natural, pouring in from a large window. The atmosphere is productive yet serene, emphasizing her role as a visionary content creator and personal branding specialist." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBW0JZH435v6ne58u_aJaqIesPlN_GVsQkOW7ex6f_ICdNKOzq6mb_eBKjtARRHeDujxDxBqk_UwnbPdvbtpGvqEF5fQvYGK1sYyQJ0buyXWi9HTTNCGE9S9vRiqV4bPeL7YZEoqXOVw9APqE4nw94-VvgPwNuKKATknJ8izCblr7WsOf6zaPvnShBQyBJMFOGqzpkMdb6d4DDXXIhpO1Jn2sDWr8k4Y3Y1ynrLM11_Wk67mUJPdBD4"/>
+<div class="absolute inset-0 bg-gradient-to-t from-primary/20 to-transparent"></div>
+</div>
+</div>
+<div class="reveal" style="transition-delay: 200ms;">
+<h2 class="font-headline-md text-display-lg-mobile text-on-surface mb-8">Crafting Digital <br/> Elegance Since 2019</h2>
+<p class="font-body-lg text-body-lg text-on-surface-variant mb-6 leading-relaxed">
+                    My journey started with a simple passion for photography and evolved into a mission to redefine personal branding for the modern era. I believe every brand has a soul, and my job is to make that soul visible and irresistible.
+                </p>
+<div class="space-y-4">
+<div class="flex items-center gap-4">
+<span class="material-symbols-outlined text-tertiary text-2xl">verified_user</span>
+<p class="font-body-md text-body-md text-on-surface">50+ Global Brand Partnerships</p>
+</div>
+<div class="flex items-center gap-4">
+<span class="material-symbols-outlined text-tertiary text-2xl">auto_awesome</span>
+<p class="font-body-md text-body-md text-on-surface">98% Audience Engagement Rate</p>
+</div>
+<div class="flex items-center gap-4">
+<span class="material-symbols-outlined text-tertiary text-2xl">language</span>
+<p class="font-body-md text-body-md text-on-surface">Bilingual Content Specialist (EN/ID)</p>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Social Overview -->
+<section class="py-section-gap px-margin-desktop bg-surface-container-lowest">
+<div class="max-w-container-max mx-auto">
+<div class="text-center mb-20 reveal">
+<h2 class="font-headline-md text-headline-md mb-4">Digital Footprint</h2>
+<p class="font-body-md text-body-md text-on-surface-variant">Real-time statistics across major platforms.</p>
+</div>
+<div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-gutter">
+<!-- Instagram -->
+<div class="p-10 rounded-[32px] bg-secondary-container reveal group hover:-translate-y-2 transition-all duration-500">
+<div class="flex justify-between items-start mb-10">
+<span class="material-symbols-outlined text-4xl text-on-secondary-container">camera_alt</span>
+<span class="font-label-caps text-label-caps bg-white/40 px-3 py-1 rounded-full">Instagram</span>
+</div>
+<p class="font-display-lg text-headline-md mb-2">240K</p>
+<p class="font-body-md text-body-md opacity-70">Active Followers</p>
+<div class="mt-8 pt-8 border-t border-on-secondary-container/10">
+<p class="font-label-caps text-[10px] uppercase tracking-wider mb-1">Engagement Rate</p>
+<p class="font-headline-sm text-headline-sm">4.8%</p>
+</div>
+</div>
+<!-- TikTok -->
+<div class="p-10 rounded-[32px] bg-tertiary-fixed reveal group hover:-translate-y-2 transition-all duration-500" style="transition-delay: 100ms;">
+<div class="flex justify-between items-start mb-10">
+<span class="material-symbols-outlined text-4xl text-on-tertiary-fixed">music_note</span>
+<span class="font-label-caps text-label-caps bg-white/40 px-3 py-1 rounded-full">TikTok</span>
+</div>
+<p class="font-display-lg text-headline-md mb-2">1.2M</p>
+<p class="font-body-md text-body-md opacity-70">Total Likes</p>
+<div class="mt-8 pt-8 border-t border-on-tertiary-fixed/10">
+<p class="font-label-caps text-[10px] uppercase tracking-wider mb-1">Followers</p>
+<p class="font-headline-sm text-headline-sm">310K</p>
+</div>
+</div>
+<!-- YouTube -->
+<div class="p-10 rounded-[32px] bg-surface-container-high reveal group hover:-translate-y-2 transition-all duration-500" style="transition-delay: 200ms;">
+<div class="flex justify-between items-start mb-10">
+<span class="material-symbols-outlined text-4xl text-on-surface">videocam</span>
+<span class="font-label-caps text-label-caps bg-white/40 px-3 py-1 rounded-full">YouTube</span>
+</div>
+<p class="font-display-lg text-headline-md mb-2">85K</p>
+<p class="font-body-md text-body-md opacity-70">Subscribers</p>
+<div class="mt-8 pt-8 border-t border-on-surface/10">
+<p class="font-label-caps text-[10px] uppercase tracking-wider mb-1">Monthly Views</p>
+<p class="font-headline-sm text-headline-sm">500K+</p>
+</div>
+</div>
+<!-- Facebook -->
+<div class="p-10 rounded-[32px] bg-secondary-fixed reveal group hover:-translate-y-2 transition-all duration-500" style="transition-delay: 300ms;">
+<div class="flex justify-between items-start mb-10">
+<span class="material-symbols-outlined text-4xl text-on-secondary-fixed">public</span>
+<span class="font-label-caps text-label-caps bg-white/40 px-3 py-1 rounded-full">Facebook</span>
+</div>
+<p class="font-display-lg text-headline-md mb-2">45K</p>
+<p class="font-body-md text-body-md opacity-70">Community Size</p>
+<div class="mt-8 pt-8 border-t border-on-secondary-fixed/10">
+<p class="font-label-caps text-[10px] uppercase tracking-wider mb-1">Reach</p>
+<p class="font-headline-sm text-headline-sm">1.1M</p>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Services -->
+<section class="py-section-gap px-margin-desktop bg-surface overflow-hidden" id="services">
+<div class="max-w-container-max mx-auto">
+<div class="flex flex-col md:flex-row justify-between items-end mb-20 gap-8 reveal">
+<div class="max-w-2xl">
+<h2 class="font-display-lg text-headline-md md:text-display-lg mb-6">Strategic Solutions <br/> for Premium Brands</h2>
+<p class="font-body-lg text-body-lg text-on-surface-variant">Elevate your brand presence through curated content strategies and high-impact promotion.</p>
+</div>
+<button class="bg-primary text-on-primary px-8 py-4 rounded-full font-label-caps text-label-caps mb-4">View Rate Card</button>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-unit reveal">
+<div class="p-12 border border-outline-variant/30 hover:bg-surface-container transition-colors duration-700">
+<div class="w-16 h-16 rounded-full bg-tertiary-fixed flex items-center justify-center mb-8">
+<span class="material-symbols-outlined text-tertiary">inventory_2</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm mb-4">Product Review</h3>
+<p class="font-body-md text-body-md text-on-surface-variant leading-relaxed">Detailed, aesthetic reviews focused on benefits and high-end lifestyle integration.</p>
+</div>
+<div class="p-12 border border-outline-variant/30 hover:bg-surface-container transition-colors duration-700">
+<div class="w-16 h-16 rounded-full bg-secondary-fixed flex items-center justify-center mb-8">
+<span class="material-symbols-outlined text-secondary">campaign</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm mb-4">Paid Promote</h3>
+<p class="font-body-md text-body-md text-on-surface-variant leading-relaxed">Targeted story and feed placements designed for maximum conversion and reach.</p>
+</div>
+<div class="p-12 border border-outline-variant/30 hover:bg-surface-container transition-colors duration-700">
+<div class="w-16 h-16 rounded-full bg-primary-fixed flex items-center justify-center mb-8">
+<span class="material-symbols-outlined text-primary">workspace_premium</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm mb-4">Brand Ambassador</h3>
+<p class="font-body-md text-body-md text-on-surface-variant leading-relaxed">Long-term partnerships to build deep loyalty and consistent brand affinity.</p>
+</div>
+</div>
+</div>
+</section>
+<!-- Portfolio Grid -->
+<section class="py-section-gap px-margin-desktop bg-surface-container-low" id="portfolio">
+<div class="max-w-container-max mx-auto">
+<div class="mb-20 reveal">
+<h2 class="font-headline-md text-display-lg-mobile md:text-headline-md mb-4">Selected Campaigns</h2>
+<p class="font-body-md text-body-md text-on-surface-variant">Proven results for diverse industry leaders.</p>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-gutter">
+<!-- Project 1 -->
+<div class="group relative aspect-[4/3] rounded-[40px] overflow-hidden reveal">
+<img class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" data-alt="A cinematic, high-quality promotional photograph for a luxury beauty brand campaign. The image features elegant product packaging arranged artistically amidst silk fabrics and soft lighting. The aesthetic is clean, sophisticated, and high-fashion, utilizing a palette of soft golds, creamy whites, and muted pinks. It represents a successful collaboration that garnered high engagement." src="https://lh3.googleusercontent.com/aida-public/AB6AXuC9S5fgekOWku70hHM1_mdKiXBii-qSeqjReCdub4wzsJZFMci_BWUoZLFKI2sxG6kQIvoe4xyxQtIQHFngr0GwZGusuF7q-lHkiM91SN4ADkIsYVtbMyeq472vZCWX3lKZ96sgzBT-LDUuMT7H9QLYbKOuTa-297hw697x_E51Lg3zJmvJzMwsi-t778Wk1XGiUMAGxrQfTM4mPeX0PVRSpUAtF8JpiSNNTkZhqVBigtm0EdoKIAcM"/>
+<div class="absolute inset-0 bg-black/40 opacity-0 group-hover:opacity-100 transition-opacity duration-500 flex flex-col justify-end p-12 text-white">
+<p class="font-label-caps text-label-caps tracking-widest mb-2">BEAUTY &amp; SKINCARE</p>
+<h3 class="font-headline-md text-headline-md mb-4">The Radiance Collection</h3>
+<div class="flex gap-8">
+<div>
+<p class="text-sm opacity-70">Engagement</p>
+<p class="text-xl font-bold">12.5%</p>
+</div>
+<div>
+<p class="text-sm opacity-70">CTR</p>
+<p class="text-xl font-bold">3.2%</p>
+</div>
+</div>
+</div>
+</div>
+<!-- Project 2 -->
+<div class="group relative aspect-[4/3] rounded-[40px] overflow-hidden reveal" style="transition-delay: 200ms;">
+<img class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" data-alt="A stylish lifestyle photograph featuring modern tech gadgets integrated into a minimalist, aesthetic home workspace. The scene is bright and airy, with soft natural light highlighting the sleek design of the devices. The composition is balanced and professional, emphasizing a 'lifestyle-first' approach to technology marketing. Colors are dominated by cool greys and soft blues." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBHp2B_6zag1JVZoa7YnLFMTxYa0ctBZHt588x7tME16Y6e4TEAUE_8LMcZ8MJJXlr24Vq93ysq6Ef_YJMbn4Xmebsh-Wq1rnUFBmGptW96gguvaSCMxNV10CV19MCrKR3_l4n-_0z_RJFLLE4IgSopkbTnaMjUiTtkurCXPCUBlIUSiDn4V_Jd00R2hH3PIhRTtwoy8h5CNaox4zthwAJoUieK50rOXl5KMTIuq7ezy0gJyhdn-c19"/>
+<div class="absolute inset-0 bg-black/40 opacity-0 group-hover:opacity-100 transition-opacity duration-500 flex flex-col justify-end p-12 text-white">
+<p class="font-label-caps text-label-caps tracking-widest mb-2">LIFESTYLE TECH</p>
+<h3 class="font-headline-md text-headline-md mb-4">Smart Living Series</h3>
+<div class="flex gap-8">
+<div>
+<p class="text-sm opacity-70">Impressions</p>
+<p class="text-xl font-bold">2.1M</p>
+</div>
+<div>
+<p class="text-sm opacity-70">Saves</p>
+<p class="text-xl font-bold">45K</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Hasil Pembelajaran (Learning Showcase) -->
+<section class="py-section-gap px-margin-desktop bg-surface overflow-hidden">
+<div class="max-w-container-max mx-auto">
+<h2 class="font-headline-md text-headline-md mb-12 reveal">Hasil Pembelajaran</h2>
+<div class="flex gap-8 overflow-x-auto pb-12 snap-x no-scrollbar" id="learning-slider">
+<!-- Learning Card 1 -->
+<div class="flex-none w-[350px] snap-center reveal">
+<div class="rounded-3xl overflow-hidden glass-card p-4 transition-all hover:shadow-2xl">
+<div class="aspect-video rounded-2xl overflow-hidden mb-6">
+<img class="w-full h-full object-cover" data-alt="A sophisticated visual representation of Personal Branding. The image shows an aesthetic arrangement of a designer journal, a sleek smartphone displaying a curated social media profile, and a minimalist business card on a marble surface. The lighting is soft and professional, with a color palette of muted lavender and soft greys, symbolizing strategic identity crafting." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDPH5045y1InZEEFfcl4QV0qeuDoQiyDqDzh_K4etjg6pKobNg3aSFkqx2euzAGxqbSotjt1qZYMI-J_YnS1wu1s0xP3wgbJQt_MY4xBhhw4sxTbNFTtCXRyxXFhVlu_RKmP_XHV90HHvtdAz9tWlaqwqOSjmqPhb2cCwLNFesX_j9dvWwDs0888LHAmqgIFd14svV7mXy6CyPOraFqqearxyvINCvNx5jMGO6EfOEuQFUN-inYS9pt"/>
+</div>
+<h3 class="font-headline-sm text-headline-sm mb-3">Personal Branding</h3>
+<p class="font-body-md text-body-md text-on-surface-variant">Mastering the art of digital identity and strategic self-presentation in a competitive market.</p>
+</div>
+</div>
+<!-- Learning Card 2 -->
+<div class="flex-none w-[350px] snap-center reveal" style="transition-delay: 100ms;">
+<div class="rounded-3xl overflow-hidden glass-card p-4 transition-all hover:shadow-2xl">
+<div class="aspect-video rounded-2xl overflow-hidden mb-6">
+<img class="w-full h-full object-cover" data-alt="An artistic flat-lay showing the process of Content Strategy. Includes a tablet with complex analytics charts, a pencil with a sketchbook full of neat content calendars, and a cup of artisan coffee. The lighting is warm and intellectual, highlighting the fusion of creativity and data-driven planning." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAcvMe1FJi1PHBTbwjb6KTvltvg_WBkWR5CLpV_PbUW0CPToufgrutWRfks45K4dU75BdzgkziglihDCjTUteX7N0vm15W7ASVaDDhOfDVZuyD2KyjQMSkKmqZCrOc4qSLCfY-kMCdTSNkoQMYiVpk0qMZ-S9F7Q4DCq7rp-y4E-eynLS-iEqg8EhYXdtJxkXFb4rGpJ754Ej97rqCpEGDDGbj0IhaNP-tdTRwpqnHLmqqaNadD0ndg"/>
+</div>
+<h3 class="font-headline-sm text-headline-sm mb-3">Content Strategy</h3>
+<p class="font-body-md text-body-md text-on-surface-variant">Developing comprehensive roadmaps for narrative-driven growth and audience loyalty.</p>
+</div>
+</div>
+<!-- Learning Card 3 -->
+<div class="flex-none w-[350px] snap-center reveal" style="transition-delay: 200ms;">
+<div class="rounded-3xl overflow-hidden glass-card p-4 transition-all hover:shadow-2xl">
+<div class="aspect-video rounded-2xl overflow-hidden mb-6">
+<img class="w-full h-full object-cover" data-alt="A close-up photograph of a professional DSLR camera lens with beautiful bokeh in the background. The scene captures the essence of High-End Photography, with soft golden hour light creating a warm and dreamy atmosphere. It represents the technical and artistic mastery of visual storytelling." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCXeJMCKirex8FjVfuc1WVv578ErbepXLizXfrIeJ_6t9Hkbq9XpVfXsXX6f_TyaapqXZVLpMeBlB_JC1Y0JKOVFucI-cH6CQKB2zSTnfx32PHKLj906CMa2Xa3h1pmlC7ofHMNUL2LPAlTJ8_q7W9LpzxdX0Sw7UEtIqhOFi4842kIht9kLenU6otXh3Rqe1DahG7_esPz4XJMhzlQWYtgf3o0DniDY4MzvYv5NAs2IM_NK4I8djdq"/>
+</div>
+<h3 class="font-headline-sm text-headline-sm mb-3">Photography</h3>
+<p class="font-body-md text-body-md text-on-surface-variant">Expertise in lighting, composition, and high-fidelity visual capture for editorial standards.</p>
+</div>
+</div>
+<!-- Learning Card 4 -->
+<div class="flex-none w-[350px] snap-center reveal" style="transition-delay: 300ms;">
+<div class="rounded-3xl overflow-hidden glass-card p-4 transition-all hover:shadow-2xl">
+<div class="aspect-video rounded-2xl overflow-hidden mb-6">
+<img class="w-full h-full object-cover" data-alt="A modern editing suite setup with dual monitors showing a complex video timeline with vibrant color grading. A professional microphone and high-quality headphones are visible. The cool blue and purple lighting creates a technologically advanced and creative workspace vibe." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCJidRb2SkJHwViNBYTaHDMIRVAgT1Ug8T78_JqW1XClNRUcn16LMDtGgRN6mWNuowequZ9oUzLytrW3257wqEbHJKgs_FQAqL4WRgeVIDQHdlLIqkGQZQ7jF3ZknrseVzANhy2WQZWCKr2K5wp3mbVHgRKAFLMd64QTxYNMr00vDQXvo41YA6If1lhsolSbZ71O5GPPI4ZCQYufHJ5iO8fopEHH62Wp-ai6ZrOWdEE3y0Y4j28g9Ch"/>
+</div>
+<h3 class="font-headline-sm text-headline-sm mb-3">Video Editing</h3>
+<p class="font-body-md text-body-md text-on-surface-variant">Dynamic storytelling through seamless transitions, color grading, and rhythmic pacing.</p>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Achievement Reel -->
+<section class="py-section-gap px-margin-desktop bg-inverse-surface text-inverse-on-surface relative overflow-hidden">
+<div class="absolute inset-0 opacity-10">
+
+</div>
+<div class="max-w-container-max mx-auto relative z-10">
+<div class="grid grid-cols-1 md:grid-cols-3 gap-gutter items-center">
+<div class="reveal">
+<h2 class="font-display-lg text-headline-md mb-4">Milestones &amp; <br/> Impact</h2>
+<p class="font-body-lg text-body-lg opacity-70">A legacy of quality and professional excellence.</p>
+</div>
+<div class="md:col-span-2 grid grid-cols-2 gap-gutter">
+<div class="p-10 border-l border-white/10 reveal" style="transition-delay: 100ms;">
+<p class="font-display-lg text-display-lg mb-2">15M+</p>
+<p class="font-label-caps text-label-caps tracking-[0.2em] opacity-60">Total Views</p>
+</div>
+<div class="p-10 border-l border-white/10 reveal" style="transition-delay: 200ms;">
+<p class="font-display-lg text-display-lg mb-2">12</p>
+<p class="font-label-caps text-label-caps tracking-[0.2em] opacity-60">Certifications</p>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Testimonials -->
+<section class="py-section-gap px-margin-desktop bg-surface-container-low">
+<div class="max-w-container-max mx-auto">
+<div class="text-center mb-20 reveal">
+<h2 class="font-headline-md text-headline-md mb-4">Brand Testimonials</h2>
+<p class="font-body-md text-body-md text-on-surface-variant">Feedback from our valued partners.</p>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+<div class="glass-card p-12 rounded-[40px] reveal">
+<div class="flex gap-1 mb-8">
+<span class="material-symbols-outlined text-tertiary">star</span>
+<span class="material-symbols-outlined text-tertiary">star</span>
+<span class="material-symbols-outlined text-tertiary">star</span>
+<span class="material-symbols-outlined text-tertiary">star</span>
+<span class="material-symbols-outlined text-tertiary">star</span>
+</div>
+<p class="font-body-lg text-body-lg italic mb-10 text-on-surface">"Asti brings a level of professionalism and aesthetic vision that is rare in the influencer space. Her content didn't just meet our KPIs; it redefined how our brand is perceived online."</p>
+<div class="flex items-center gap-4">
+<div class="w-12 h-12 rounded-full bg-outline-variant"></div>
+<div>
+<p class="font-headline-sm text-body-md font-bold">Marketing Director</p>
+<p class="font-label-caps text-[10px] text-on-surface-variant">L'ORÉAL PARIS</p>
+</div>
+</div>
+</div>
+<div class="glass-card p-12 rounded-[40px] reveal" style="transition-delay: 200ms;">
+<div class="flex gap-1 mb-8">
+<span class="material-symbols-outlined text-tertiary">star</span>
+<span class="material-symbols-outlined text-tertiary">star</span>
+<span class="material-symbols-outlined text-tertiary">star</span>
+<span class="material-symbols-outlined text-tertiary">star</span>
+<span class="material-symbols-outlined text-tertiary">star</span>
+</div>
+<p class="font-body-lg text-body-lg italic mb-10 text-on-surface">"Collaborating with Asti was seamless. Her understanding of our brand ethos was immediate, and the engagement we received from her campaign was exceptionally high-quality."</p>
+<div class="flex items-center gap-4">
+<div class="w-12 h-12 rounded-full bg-outline-variant"></div>
+<div>
+<p class="font-headline-sm text-body-md font-bold">Brand Manager</p>
+<p class="font-label-caps text-[10px] text-on-surface-variant">SAMSUNG MOBILE</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Contact Section -->
+<section class="py-section-gap px-margin-desktop bg-surface relative" id="contact">
+<div class="max-w-container-max mx-auto grid grid-cols-1 lg:grid-cols-12 gap-20">
+<div class="lg:col-span-5 reveal">
+<h2 class="font-display-lg text-headline-md md:text-display-lg mb-8">Let's Create <br/> Something <br/> Iconic</h2>
+<p class="font-body-lg text-body-lg text-on-surface-variant mb-12">I'm currently accepting new collaborations for 2024. Reach out and let's discuss your vision.</p>
+<div class="space-y-6">
+<div class="flex items-center gap-4">
+<div class="w-12 h-12 rounded-full bg-surface-container flex items-center justify-center">
+<span class="material-symbols-outlined text-primary">mail</span>
+</div>
+<p class="font-body-md text-body-md">hello@astifebryuna.com</p>
+</div>
+<div class="flex items-center gap-4">
+<div class="w-12 h-12 rounded-full bg-surface-container flex items-center justify-center">
+<span class="material-symbols-outlined text-primary">location_on</span>
+</div>
+<p class="font-body-md text-body-md">Jakarta, Indonesia</p>
+</div>
+</div>
+</div>
+<div class="lg:col-span-7 reveal" style="transition-delay: 200ms;">
+<form class="space-y-8 glass-card p-12 rounded-[40px]">
+<div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+<div class="space-y-2">
+<label class="font-label-caps text-label-caps text-on-surface-variant">Full Name</label>
+<input class="w-full bg-transparent border-0 border-b border-outline-variant/30 focus:ring-0 focus:border-tertiary py-3 transition-colors placeholder:text-outline-variant/50" placeholder="John Doe" type="text"/>
+</div>
+<div class="space-y-2">
+<label class="font-label-caps text-label-caps text-on-surface-variant">Email Address</label>
+<input class="w-full bg-transparent border-0 border-b border-outline-variant/30 focus:ring-0 focus:border-tertiary py-3 transition-colors placeholder:text-outline-variant/50" placeholder="john@example.com" type="email"/>
+</div>
+</div>
+<div class="space-y-2">
+<label class="font-label-caps text-label-caps text-on-surface-variant">Brand / Company</label>
+<input class="w-full bg-transparent border-0 border-b border-outline-variant/30 focus:ring-0 focus:border-tertiary py-3 transition-colors placeholder:text-outline-variant/50" placeholder="Luxury Lifestyle Inc." type="text"/>
+</div>
+<div class="space-y-2">
+<label class="font-label-caps text-label-caps text-on-surface-variant">Message</label>
+<textarea class="w-full bg-transparent border-0 border-b border-outline-variant/30 focus:ring-0 focus:border-tertiary py-3 transition-colors placeholder:text-outline-variant/50 resize-none" placeholder="Tell me about your project..." rows="4"></textarea>
+</div>
+<button class="w-full bg-inverse-surface text-inverse-on-surface py-6 rounded-2xl font-label-caps text-label-caps tracking-widest hover:bg-tertiary transition-all">Send Inquiry</button>
+</form>
+</div>
+</div>
+</section>
+<!-- Footer -->
+<footer class="w-full py-20 px-margin-desktop bg-surface border-t border-outline-variant/20 flex flex-col md:flex-row justify-between items-center gap-unit">
+<div class="font-display-lg text-headline-sm text-on-surface">Asti Febryuna</div>
+<p class="font-body-md text-body-md text-outline dark:text-outline-variant opacity-80">© 2024 Asti Febryuna Putri Malieti. All Rights Reserved.</p>
+<div class="flex gap-8">
+<a class="font-body-md text-on-surface-variant hover:text-primary transition-opacity underline decoration-1 underline-offset-4" href="#">Privacy Policy</a>
+<a class="font-body-md text-on-surface-variant hover:text-primary transition-opacity underline decoration-1 underline-offset-4" href="#">Terms of Service</a>
+<a class="font-body-md text-on-surface-variant hover:text-primary transition-opacity underline decoration-1 underline-offset-4" href="#">Press Kit</a>
+</div>
+</footer>
+<script>
+        // Scroll reveal animation
+        const observerOptions = {
+            threshold: 0.1
+        };
+
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('active');
+                }
+            });
+        }, observerOptions);
+
+        document.querySelectorAll('.reveal').forEach(el => observer.observe(el));
+
+        // Smooth scroll for nav links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                document.querySelector(this.getAttribute('href')).scrollIntoView({
+                    behavior: 'smooth'
+                });
+            });
+        });
+
+        // Interactive mouse effect for glass cards
+        document.querySelectorAll('.glass-card').forEach(card => {
+            card.addEventListener('mousemove', (e) => {
+                const rect = card.getBoundingClientRect();
+                const x = e.clientX - rect.left;
+                const y = e.clientY - rect.top;
+                card.style.setProperty('--mouse-x', `${x}px`);
+                card.style.setProperty('--mouse-y', `${y}px`);
+            });
+        });
+    </script>
+</body></html>
